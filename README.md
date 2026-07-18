@@ -7,6 +7,7 @@ Core Features:
 - Dynamic difficulty: game speed rises as time goes on
 - Adjustable values: gravity, pipe spacing, flying speed and more in Inspector
 This project is built on Unity 2022.3 with pure C# code and no third-party plugins. All art resources are hand-drawn by myself. The code is neatly structured with detailed comments for self-study.
+
 本项目为Unity独立制作的FlappyBird风格游戏，拥有完整流程：主菜单、设置、游戏对局、结算界面。
 核心功能：
 - 背景音乐、音效可以分别调节音量
