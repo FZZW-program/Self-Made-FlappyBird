@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - bird
+  - farfarbackgroun
+  - river
+  - road
+  - sky
+  - guardrail
+  - farfarbackground
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - bird
+  - Water
+  - UI
+  - cloud
+  - background
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: background
+    uniqueID: 1699111829
+    locked: 0
+  - name: cloud
+    uniqueID: 3944222293
+    locked: 0
+  - name: bird
+    uniqueID: 65433507
+    locked: 0
+  - name: food
+    uniqueID: 1722993367
+    locked: 0
+  - name: pipeline
+    uniqueID: 260482443
+    locked: 0
